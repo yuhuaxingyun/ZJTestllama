@@ -1,0 +1,78 @@
+# Xcode
+.DS_Store
+*/build/*
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata
+profile
+*.moved-aside
+DerivedData
+*.dSYM/
+*.hmap
+*.xccheckout
+*.xcscmblueprint
+build
+
+# CocoaPods
+Pods/
+!Podfile.lock
+
+# Carthage
+Carthage/
+!Cartfile.resolved
+
+# Swift Package Manager
+.swiftpm
+.build/
+Packages/
+
+# AppCode
+.idea/
+
+# OS X
+*.swp
+*~.nib
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# Local development
+.env
+.env.local
+artifacts/
+buglybin
+.local-build
+/packaging/*
+!packaging/build.sh
+!packaging/upload_oss_file.py
+!packaging/README.md
+!packaging/jenkins.env.example
+!packaging/local_build.env.example
+graphify-out/*
+__pycache__
+
+# AI tools
+.cursor/
+.qoder/
+.trae/
+.fleet/
+.claude/*
+.omo/
+.workbuddy/
+
+# Swift obfuscation mapping output
+swift-obfuscation-output/
+
+# System files
+Thumbs.db
+
+!LocalPackets/
